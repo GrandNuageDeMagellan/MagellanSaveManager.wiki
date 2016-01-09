@@ -6,19 +6,6 @@ INSTALLATION :
 
     -unzip files and exec the .py, select the .sbs fil in the save directory
 
-EXÉCUTION :
-    -$ ./Image <filename.pgm3D> ou -$ ./Image
-    
-COMMANDE :
-    -Z et S -> Translation in Z
-    -Q et D -> Translation in X
-    -R et F -> Translation in Y
+Instalation :
 
-    -Souris-Clic-gauche + Drag -> Rotation d'axe X et Y
-    -A et E -> Rotation  d'axe Z
-
-    -o charger un fichier
-    -PageUp recharge le model avec tous les voxels (affiche le nombre de voxels)
-    -PageDown recharge le model en affichant que les interfaces
-
-    -Echap quitter
+extract : extract the selected grids of the save and save it in gridName.sbc in the folder of the .py
