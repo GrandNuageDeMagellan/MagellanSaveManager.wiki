@@ -6,6 +6,6 @@ INSTALLATION :
 
     -unzip files and exec the .py, select the .sbs fil in the save directory
 
-Instalation :
+Utilisation :
 
 extract : extract the selected grids of the save and save it in gridName.sbc in the folder of the .py
