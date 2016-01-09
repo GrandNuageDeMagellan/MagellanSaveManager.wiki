@@ -1,6 +1,6 @@
 REQUIERT : 
 
-    - Python 3 [Dowload Python](https://www.python.org/ftp/python/3.5.1/python-3.5.1.exe)
+    - Python 3 (https://www.python.org/ftp/python/3.5.1/python-3.5.1.exe)
     - 
 
 INSTALLATION : 
