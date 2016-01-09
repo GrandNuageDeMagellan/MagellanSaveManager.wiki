@@ -4,10 +4,7 @@ REQUIERT :
 
 INSTALLATION : 
 
-    - Unzip the file.
-    - 
-    -$ cmake ..
-    -$ make
+    -unzip files and exec the .py, select the .sbs fil in the save directory
 
 EXÉCUTION :
     -$ ./Image <filename.pgm3D> ou -$ ./Image
